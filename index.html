@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hadex | Sitios y automatizaciones para negocios locales</title>
+<meta name="description" content="Sitios web de una página y respuestas automáticas de WhatsApp para negocios locales.">
+<meta property="og:title" content="Hadex | Sitios y automatizaciones para negocios locales">
+<meta property="og:description" content="Sitios web de una página y respuestas automáticas de WhatsApp para negocios locales.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<style>
+:root{
+  --tinta:#1f2933; --suave:#52606d; --fondo:#ffffff; --crema:#f5f7f8;
+  --verde:#0f766e; --verde-osc:#0b5a54; --linea:#d9e0e4; --aviso:#fff4d6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--tinta);background:var(--fondo);line-height:1.6;font-size:1.0625rem}
+.wrap{max-width:960px;margin:0 auto;padding:0 1.25rem}
+section{padding:3.5rem 0}
+section:nth-of-type(even){background:var(--crema)}
+h1,h2,h3{line-height:1.2;margin:0 0 .75rem}
+h1{font-size:clamp(2rem,6vw,3rem)}
+h2{font-size:clamp(1.5rem,4vw,2rem)}
+h3{font-size:1.15rem}
+p{margin:0 0 1rem}
+a{color:var(--verde-osc)}
+a:focus-visible,.btn:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+.btn{display:inline-block;background:var(--verde);color:#fff;text-decoration:none;font-weight:600;padding:.8rem 1.4rem;border-radius:.6rem}
+.btn:hover{background:var(--verde-osc)}
+.btn.sec{background:transparent;color:var(--verde-osc);border:2px solid var(--verde)}
+.hero{padding:4rem 0 3.5rem}
+.hero .lema{font-size:1.25rem;color:var(--suave);max-width:36rem}
+.marca{font-weight:700;color:var(--verde-osc);margin-bottom:1.5rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.grid4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:#fff;border:1px solid var(--linea);border-radius:.8rem;padding:1.25rem}
+.card ul{padding-left:1.1rem;margin:.5rem 0}
+.tag{display:inline-block;font-size:.85rem;background:#e6f4f2;color:var(--verde-osc);border-radius:.4rem;padding:.1rem .5rem;margin-bottom:.5rem}
+.ph{background:var(--aviso);border:1px dashed #b7791f;border-radius:.4rem;padding:.15rem .5rem;font-weight:600}
+ol.pasos{padding-left:0;list-style:none;counter-reset:p;display:grid;gap:.8rem}
+ol.pasos li{counter-increment:p;background:#fff;border:1px solid var(--linea);border-radius:.8rem;padding:1rem 1rem 1rem 3.5rem;position:relative}
+ol.pasos li::before{content:counter(p);position:absolute;left:1rem;top:.9rem;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--verde);color:#fff;text-align:center;font-weight:700;line-height:1.8rem}
+footer{padding:2rem 0;font-size:.9rem;color:var(--suave);border-top:1px solid var(--linea)}
+nav{position:sticky;top:0;background:rgba(255,255,255,.96);border-bottom:1px solid var(--linea);z-index:5}
+nav .wrap{display:flex;gap:1rem;align-items:center;justify-content:space-between;padding-top:.6rem;padding-bottom:.6rem}
+nav a{font-size:.95rem;text-decoration:none}
+nav .links{display:flex;gap:1rem;flex-wrap:wrap}
+@media (max-width:560px){nav .links a:not(.cta){display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Principal">
+  <div class="wrap">
+    <strong>Hadex</strong>
+    <div class="links">
+      <a href="#servicios">Servicios</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#como-trabajo">Cómo trabajo</a>
+      <a class="cta" href="#contacto">Contacto</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+<!-- 1. Portada -->
+<header class="hero">
+  <div class="wrap">
+    <p class="marca">Hadex</p>
+    <h1>Sitios web y respuestas automáticas para negocios locales.</h1>
+    <p class="lema">Una página clara y respuestas listas para que no pierdas clientes por no contestar a tiempo.</p>
+    <p>
+      <a class="btn" href="https://wa.me/525559463009?text=Hola%20Hadex%2C%20vi%20tu%20portafolio" rel="noopener">Escríbeme por WhatsApp</a>
+      <a class="btn sec" href="#servicios">Ver paquetes</a>
+    </p>
+  </div>
+</header>
+
+<!-- 2. Problema -->
+<section id="problema">
+  <div class="wrap">
+    <h2>¿Te pasa esto?</h2>
+    <div class="grid">
+      <div class="card"><h3>No te encuentran</h3><p>Tus clientes buscan en internet y no aparece tu horario ni tu ubicación.</p></div>
+      <div class="card"><h3>Mensajes sin responder</h3><p>Contestas lo mismo muchas veces al día y a veces no alcanzas.</p></div>
+      <div class="card"><h3>Citas desordenadas</h3><p>Apartar citas o pedidos por chat se vuelve un lío.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Servicios -->
+<section id="servicios">
+  <div class="wrap">
+    <h2>Servicios: 4 paquetes</h2>
+    <p>Precio: cotiza por WhatsApp, sin compromiso. Se paga 50 % al empezar y 50 % al entregar. Incluye 2 revisiones (1 en el paquete Inicio).</p>
+    <div class="grid grid4">
+      <article class="card">
+        <span class="tag">Paquete Inicio</span>
+        <h3>Tarjeta digital</h3>
+        <ul>
+          <li>Página corta con nombre, horarios y servicios</li>
+          <li>Botón de WhatsApp y mapa de Google</li>
+          <li>Plantilla lista, sin diseño a la medida</li>
+          <li>1 revisión</li>
+        </ul>
+        <p><strong>Tiempo:</strong> 1 a 2 días</p>
+        <p><strong>Precio:</strong> Cotiza por WhatsApp</p>
+      </article>
+      <article class="card">
+        <span class="tag">Paquete A</span>
+        <h3>Presencia básica</h3>
+        <ul>
+          <li>Sitio de 1 página</li>
+          <li>Botón de WhatsApp y mapa de Google</li>
+          <li>Horarios y aviso de privacidad básico</li>
+          <li>HTTPS</li>
+        </ul>
+        <p><strong>Tiempo:</strong> 5 a 7 días</p>
+        <p><strong>Precio:</strong> Cotiza por WhatsApp</p>
+      </article>
+      <article class="card">
+        <span class="tag">Paquete B</span>
+        <h3>Respuestas automáticas</h3>
+        <ul>
+          <li>Mensajes de bienvenida y de ausencia</li>
+          <li>Preguntas frecuentes (WhatsApp Business)</li>
+          <li>Catálogo y etiquetas</li>
+          <li>Guía de uso</li>
+        </ul>
+        <p><strong>Tiempo:</strong> 2 a 3 días</p>
+        <p><strong>Precio:</strong> Cotiza por WhatsApp</p>
+      </article>
+      <article class="card">
+        <span class="tag">Paquete C</span>
+        <h3>Bot de WhatsApp oficial</h3>
+        <ul>
+          <li>Flujo de citas o pedidos con la API oficial o un proveedor autorizado</li>
+          <li>Confirmaciones y paso a una persona</li>
+          <li>Guía de uso</li>
+        </ul>
+        <p><strong>Tiempo:</strong> 2 a 3 semanas, sujeto a aprobación de Meta</p>
+        <p><strong>Precio:</strong> Cotiza por WhatsApp (el costo de mensajes de Meta lo paga el negocio)</p>
+      </article>
+    </div>
+    <p style="margin-top:1rem;color:var(--suave);font-size:.95rem">No incluye: fotos y textos del negocio (los da el cliente), tienda en línea, atención 24 h, datos clínicos de pacientes, soporte ilimitado. El dominio se paga aparte.</p>
+  </div>
+</section>
+
+<!-- 4. Proyectos -->
+<section id="proyectos">
+  <div class="wrap">
+    <h2>Proyectos</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Página de nefrología</h3>
+        <p><strong>Problema:</strong> Quería estudiar nefrología con esquemas claros en un solo lugar.</p>
+        <p><strong>Qué hice:</strong> Armé una página de estudio con láminas ilustradas originales, publicada gratis con licencia abierta.</p>
+        <p><a href="https://nefroipeth.github.io" rel="noopener">Ver el proyecto</a></p>
+      </article>
+      <article class="card">
+        <h3>Página del proceso de enfermería</h3>
+        <p><strong>Problema:</strong> Es fácil memorizar los cinco pasos y no entender cuándo se avanza o se regresa.</p>
+        <p><strong>Qué hice:</strong> Hice una página que muestra el ciclo, explica cada paso y deja practicar con preguntas, con fuentes citadas.</p>
+        <p><a href="https://nefroipeth.github.io/proceso-enfermeria" rel="noopener">Ver el proyecto</a></p>
+      </article>
+      <article class="card">
+        <h3>Demo de un negocio ficticio</h3>
+        <p>Ejemplo inventado para mostrar cómo quedaría. No es un cliente real.</p>
+        <p><strong>Problema y qué hice:</strong> Ejemplo para mostrar el proceso: de un negocio sin presencia en línea a una página simple con contacto directo.</p>
+        <p>Demo en preparación.</p>
+      </article>
+    </div>
+    
+  </div>
+</section>
+
+<!-- 5. Cómo trabajo -->
+<section id="como-trabajo">
+  <div class="wrap">
+    <h2>Cómo trabajo</h2>
+    <ol class="pasos">
+      <li><strong>Platicamos.</strong> Me cuentas qué necesita tu negocio.</li>
+      <li><strong>Propuesta.</strong> Te mando por escrito qué incluye, cuánto cuesta y en cuánto tiempo.</li>
+      <li><strong>50 % y desarrollo.</strong> Con el anticipo empiezo a trabajar.</li>
+      <li><strong>Entrega y revisiones.</strong> Revisas, ajustamos (2 revisiones) y se paga el otro 50 %.</li>
+    </ol>
+    <p style="margin-top:1rem">Sin sorpresas: te explico qué incluye, avanzamos con un anticipo y puedes pedir 2 revisiones antes de pagar el resto.</p>
+  </div>
+</section>
+
+<!-- 6. Sobre mí -->
+<section id="sobre-mi">
+  <div class="wrap">
+    <h2>Sobre mí</h2>
+    <p>Soy Hadex, estudiante de Enfermería que programa con herramientas de IA.</p>
+    <p>Uso la IA para avanzar más rápido, pero reviso y pruebo todo lo que entrego.</p>
+    <p>Me gusta resolver problemas pequeños y concretos. Soy estudiante, no enfermero titulado.</p>
+  </div>
+</section>
+
+<!-- 7. Privacidad y seguridad -->
+<section id="privacidad">
+  <div class="wrap">
+    <h2>Privacidad y seguridad</h2>
+    <div class="grid">
+      <div class="card"><h3>HTTPS</h3><p>Tu sitio carga con conexión segura.</p></div>
+      <div class="card"><h3>Accesos tuyos</h3><p>Los accesos de tu negocio son tuyos y se entregan al terminar.</p></div>
+      <div class="card"><h3>Sin datos de pacientes</h3><p>No necesito datos de pacientes para trabajar. El negocio es responsable de lo que sus clientes le escriben.</p></div>
+    </div>
+    <p style="margin-top:1rem">Cuido tu información: solo uso lo que me mandas para el trabajo. No necesito datos de pacientes.</p>
+  </div>
+</section>
+
+<!-- 8. Contacto -->
+<section id="contacto">
+  <div class="wrap">
+    <h2>Contacto</h2>
+    <p>Cuéntame de tu negocio y vemos qué paquete te conviene.</p>
+    <p>
+      <a class="btn" href="https://wa.me/525559463009?text=Hola%20Hadex%2C%20vi%20tu%20portafolio" rel="noopener">WhatsApp</a>
+      <a class="btn sec" href="mailto:romeroa6550@gmail.com">Correo</a>
+    </p>
+    <p>WhatsApp: 55 5946 3009 · Correo: romeroa6550@gmail.com</p>
+    <p><a href="#aviso">Aviso de privacidad</a></p>
+    <div id="aviso" class="card">
+      <h3>Aviso de privacidad</h3>
+      <p><strong>Responsable:</strong> Hadex. Contacto: romeroa6550@gmail.com o WhatsApp 55 5946 3009.</p>
+      <p><strong>Datos que se usan:</strong> los que me mandes por WhatsApp o correo (nombre, teléfono y tu mensaje).</p>
+      <p><strong>Para qué:</strong> responderte y darte seguimiento a tu solicitud.</p>
+      <p>No se venden. Solo se comparten con los servicios necesarios para responderte, como WhatsApp (Meta) o el hosting. No necesito ni guardo datos de pacientes ni datos de salud.</p>
+      <p>Puedes pedirme que corrija o borre tus datos escribiéndome al contacto de arriba.</p>
+      <p>Este aviso puede cambiar. Última actualización: 2026-12-08.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Hadex · Sitios y automatizaciones para negocios locales · 2026</div>
+</footer>
+
+</body>
+</html>

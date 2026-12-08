@@ -269,9 +269,6 @@ footer{border-top:1px solid var(--line);padding:2rem 0 3rem;font-size:.9rem;colo
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
 footer a{color:var(--muted)}
 footer nav{display:flex;gap:1.2rem;flex-wrap:wrap}
-/* progreso y navegación activa */
-.progreso{position:fixed;inset:0 0 auto 0;height:3px;z-index:60;pointer-events:none}
-.progreso i{display:block;height:100%;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(0)}
 .links a[aria-current=true]:not(.btn){color:var(--ink);background:var(--tint)}
 /* quiz */
 .quiz{display:grid;grid-template-columns:1.2fr .8fr;gap:0;overflow:hidden}
@@ -340,7 +337,6 @@ footer nav{display:flex;gap:1.2rem;flex-wrap:wrap}
 </style>
 </head>
 <body>
-<div class="progreso" aria-hidden="true"><i></i></div>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 
 <header class="top">
@@ -720,10 +716,7 @@ footer nav{display:flex;gap:1.2rem;flex-wrap:wrap}
   m.addEventListener("click",function(e){if(e.target.closest("a"))set(false)});
   document.addEventListener("keydown",function(e){if(e.key==="Escape"&&b.getAttribute("aria-expanded")==="true"){set(false);b.focus()}});
   var mq=matchMedia("(min-width:941px)");(mq.addEventListener?mq.addEventListener("change",function(x){if(x.matches)set(false)}):0);
-  /* progreso y sección activa */
-  var pg=document.querySelector(".progreso i"),tk=false;
-  function prog(){var h=document.documentElement.scrollHeight-innerHeight;pg.style.transform="scaleX("+(h>0?Math.min(1,scrollY/h):0)+")";tk=false}
-  addEventListener("scroll",function(){if(!tk){tk=true;requestAnimationFrame(prog)}},{passive:true});prog();
+  /* sección activa */
   var ln={};document.querySelectorAll('.links a[href^="#"]').forEach(function(a){ln[a.getAttribute("href").slice(1)]=a});
   if("IntersectionObserver" in window){
     var so=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){Object.keys(ln).forEach(function(k){ln[k].removeAttribute("aria-current")});var a=ln[x.target.id];if(a)a.setAttribute("aria-current","true")}})},{rootMargin:"-45% 0px -50% 0px"});

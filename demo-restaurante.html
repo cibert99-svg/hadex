@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Café Ejemplo | Cafetería y restaurante (ejemplo)</title>
+<meta name="description" content="Café Ejemplo: Cafetería y restaurante (ejemplo). Negocio inventado para mostrar cómo se vería tu página. Aquí iría una descripción breve y sincera de tu negocio.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Café Ejemplo | Cafetería y restaurante (ejemplo)">
+<meta property="og:description" content="Negocio inventado para mostrar cómo se vería tu página. Aquí iría una descripción breve y sincera de tu negocio.">
+<meta name="theme-color" content="#9a3412">
+<style>
+:root{color-scheme:light;--bg:#f5f8f7;--surface:#fff;--surface-2:#ecf2f1;--ink:#0a1615;--muted:#44575a;--line:rgba(10,22,21,.12);--line-2:rgba(10,22,21,.24);--accent:#0f766e;--accent-ink:#fff;--accent-hi:#0b5a54;--deep:#04302c;--link:#0b5a54;--focus:#b45309;--tint:rgba(15,118,110,.09);--shadow-s:0 1px 2px rgba(10,22,21,.06);--shadow-m:0 1px 2px rgba(10,22,21,.05),0 14px 34px -14px rgba(10,22,21,.2);--r:20px;--font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.03em;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(2.35rem,6.2vw + .4rem,4.4rem);letter-spacing:-.04em;line-height:1.02}
+h2{font-size:clamp(1.8rem,3.4vw + .6rem,2.9rem)}
+h3{font-size:1.25rem;letter-spacing:-.02em;line-height:1.2}
+p{margin:0 0 1rem}
+a{color:var(--link);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.wrap{width:min(72rem,100% - 2.5rem);margin-inline:auto}
+.saltar{position:absolute;left:1rem;top:-4rem;background:var(--ink);color:var(--bg);padding:.7rem 1.1rem;border-radius:10px;z-index:100;font-weight:600;text-decoration:none;transition:top .15s}
+.saltar:focus{top:1rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.8125rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--link);margin:0 0 1rem}
+.eyebrow::before{content:"";width:1.6rem;height:1px;background:currentColor}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3rem;padding:.75rem 1.5rem;border-radius:999px;background:var(--accent);color:var(--accent-ink);font:600 1rem/1.2 var(--font);text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px var(--accent);text-decoration:none}
+.btn:active{transform:none}
+.btn.sec{background:transparent;color:var(--ink);border-color:var(--line-2)}
+.btn.sec:hover{border-color:var(--ink);box-shadow:none}
+.btn.sm{min-height:2.5rem;padding:.5rem 1.1rem;font-size:.9375rem}
+.btn svg{width:1.15em;height:1.15em;flex:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow-s)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+:root{--accent:#9a3412;--accent-hi:#7c2d12;--link:#7c2d12;--accent-ink:#fff}
+body{background:var(--bg)}
+.wrap{width:min(60rem,100% - 2.5rem)}
+.banner{background:#fff4d6;border-bottom:2px solid #b7791f;color:#1f2933;text-align:center;padding:.7rem 1rem;font-weight:700;font-size:.9688rem}
+.portada{position:relative;overflow:hidden;padding:clamp(3.5rem,9vw,7rem) 0 clamp(3rem,7vw,5.5rem)}
+.portada::before{content:"";position:absolute;right:-12rem;top:-14rem;width:40rem;height:40rem;background:radial-gradient(closest-side,color-mix(in srgb,var(--accent) 22%,transparent),transparent 70%);pointer-events:none}
+.portada .wrap{position:relative}
+.giro{display:inline-block;margin:0 0 1.3rem;font-size:.8125rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent-hi);background:color-mix(in srgb,var(--accent) 10%,transparent);padding:.35rem .9rem;border-radius:99px}
+.portada h1{max-width:16ch}
+.desc{font-size:clamp(1.1rem,1vw + .9rem,1.35rem);color:var(--muted);max-width:34rem;margin:1.4rem 0 2rem;line-height:1.5}
+.btn:hover{background:var(--accent-hi);box-shadow:0 10px 24px -10px var(--accent-hi)}
+section.bl{padding:clamp(2.2rem,5vw,3.6rem) 0}
+h2{font-size:clamp(1.5rem,2.4vw + .8rem,2.2rem);margin-bottom:1.4rem}
+ul.lista{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.8rem}
+ul.lista li{padding:1rem 1.2rem;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-s);font-weight:600;border-left:4px solid var(--accent)}
+ul.horas{list-style:none;margin:0;padding:.4rem 1.4rem;max-width:30rem;border-radius:var(--r);background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-s)}
+ul.horas li{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
+ul.horas li:last-child{border:0}
+ul.horas li span:first-child{font-weight:600}
+ul.horas li span:last-child{color:var(--muted)}
+address{font-style:normal;margin-bottom:1.2rem;font-size:1.125rem}
+.priv{background:var(--surface-2);border-top:1px solid var(--line)}
+.priv p{color:var(--muted);font-size:.9375rem;margin:.4rem 0;max-width:46rem}
+.priv h2{font-size:1.25rem;margin-bottom:.8rem}
+footer{padding:1.8rem 0 2.5rem;text-align:center;font-size:.875rem;color:var(--muted);border-top:1px solid var(--line)}
+footer p{margin:.2rem 0}
+footer a{color:var(--muted)}
+@media print{.banner{display:none}}
+</style>
+</head>
+<body>
+<div class="banner" role="note">Ejemplo ficticio, no es un cliente real. Datos y teléfono inventados.</div>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="portada">
+<div class="wrap">
+<p class="giro">Cafetería y restaurante (ejemplo)</p>
+<h1 id="titulo">Café Ejemplo</h1>
+<p class="desc">Negocio inventado para mostrar cómo se vería tu página. Aquí iría una descripción breve y sincera de tu negocio.</p>
+<a class="btn" data-wa="525500000000" data-msg="Hola, vi su página. ¿Tienen mesa disponible hoy?" href="https://wa.me/525500000000" rel="noopener">Escríbenos por WhatsApp</a>
+</div>
+</header>
+<main id="contenido">
+<section class="bl" aria-labelledby="servicios">
+<div class="wrap">
+<h2 id="servicios">Servicios</h2>
+<ul class="lista">
+<li>Desayunos</li>
+<li>Comidas</li>
+<li>Café y bebidas</li>
+<li>Postres</li>
+<li>Reservaciones por WhatsApp</li>
+</ul>
+</div>
+</section>
+<section class="bl" aria-labelledby="horarios" style="padding-top:0">
+<div class="wrap">
+<h2 id="horarios">Horarios</h2>
+<ul class="horas">
+<li><span>Lunes a sábado</span><span>9:00 a 21:00</span></li>
+<li><span>Domingo</span><span>9:00 a 18:00</span></li>
+</ul>
+</div>
+</section>
+<section class="bl" aria-labelledby="ubicacion" style="padding-top:0">
+<div class="wrap">
+<h2 id="ubicacion">Ubicación</h2>
+<address>Calle Ejemplo 123, Col. Ficticia, Ciudad de México, CP 00000</address>
+<a class="btn sec" href="https://www.google.com/maps/search/?api=1&amp;query=Ciudad+de+Mexico" target="_blank" rel="noopener noreferrer">Ver en Google Maps<span class="sr"> (se abre en otra pestaña)</span></a>
+</div>
+</section>
+<section class="bl" aria-labelledby="contacto" style="padding-top:0">
+<div class="wrap">
+<h2 id="contacto">Contacto</h2>
+<p>WhatsApp: <a data-wa="525500000000" data-msg="Hola, vi su página. ¿Tienen mesa disponible hoy?" href="https://wa.me/525500000000" rel="noopener">55 0000 0000</a></p>
+</div>
+</section>
+<section class="bl priv" aria-labelledby="privacidad">
+<div class="wrap">
+<h2 id="privacidad">Aviso de privacidad</h2>
+<p>Este sitio no recaba datos personales ni usa formularios, cookies de seguimiento o analítica. Solo muestra los datos de contacto del negocio (Café Ejemplo).</p>
+<p>Si nos escribes por WhatsApp, usaremos tu número y tu mensaje únicamente para responderte. No pedimos ni publicamos datos de salud o de clientes en este sitio. Puedes pedir que borremos tu conversación escribiéndonos al mismo número.</p>
+<p>Responsable: Café Ejemplo, Calle Ejemplo 123, Col. Ficticia, Ciudad de México, CP 00000.</p>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<p>Café Ejemplo &middot; diciembre 2026</p>
+<p>Muestra hecha por <a href="https://cibert99-svg.github.io/hadex/" rel="noopener">Hadex</a></p>
+</div>
+</footer>
+<script>
+/* Opcional: arma el enlace de WhatsApp con el mensaje codificado (encodeURIComponent). Sin JS el enlace abre el chat sin mensaje. */
+document.querySelectorAll("a[data-wa]").forEach(function(a){var m=a.getAttribute("data-msg");a.href="https://wa.me/"+a.getAttribute("data-wa")+(m?"?text="+encodeURIComponent(m):"")});
+</script>
+</body>
+</html>

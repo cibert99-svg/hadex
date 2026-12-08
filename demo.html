@@ -68,20 +68,59 @@ footer{padding:1.8rem 0 2.5rem;text-align:center;font-size:.875rem;color:var(--m
 footer p{margin:.2rem 0}
 footer a{color:var(--muted)}
 @media print{.banner{display:none}}
+
+.portada{padding:clamp(2rem,6vw,5rem) 0}
+.portada .wrap{display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);align-items:center;gap:clamp(1.5rem,4vw,3.5rem)}
+.portada figure{margin:0}
+.portada img{display:block;width:100%;aspect-ratio:3 / 2;object-fit:cover;border-radius:28px 28px 6px 28px;box-shadow:var(--shadow-m)}
+.portada .acciones{display:flex;flex-wrap:wrap;gap:.75rem}
+.portada .desc{margin:1rem 0 1.5rem}
+body{background:var(--demo-bg,var(--bg))}
+.simulador{background:var(--demo-bg,var(--surface-2));border:1px solid var(--line);border-radius:var(--r);padding:clamp(1rem,4vw,2rem)}
+.simulador h2{margin-bottom:.5rem}
+.simulador p{max-width:53ch}
+.campos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1rem 0}
+.campos label{font-weight:600;display:grid;align-content:start;gap:.3rem}
+.campos select{font:inherit;width:100%;min-height:3rem;background:var(--surface);color:var(--ink);border:1px solid var(--muted);border-radius:8px;padding:.4rem}
+.resultado:not(:empty){margin:1rem 0 0;padding:.8rem 1rem;background:var(--surface);border-left:4px solid var(--accent);border-radius:6px}
+.fichas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:1rem 0}
+.fichas details{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:10px;padding:.8rem 1rem}
+.fichas summary{cursor:pointer;color:var(--link);font-weight:700}
+.fichas p{margin:.65rem 0 0}
+.fichas button{margin-top:.7rem}
+@media(max-width:720px){.portada .wrap,.campos,.fichas{grid-template-columns:1fr}}
+body{--demo-bg:#edf6f3}.portada img{border-radius:50% 50% 1rem 1rem}.portada h1{letter-spacing:-.055em}
 </style>
 </head>
 <body>
 <div class="banner" role="note">Ejemplo ficticio, no es un cliente real. Datos y teléfono inventados.</div>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="portada">
-<div class="wrap">
+<div class="wrap"><div>
 <p class="giro">Estética y belleza (ejemplo)</p>
 <h1 id="titulo">Estética Ejemplo</h1>
 <p class="desc">Negocio inventado para mostrar cómo se vería tu página. Aquí iría una descripción breve y sincera de tu negocio.</p>
-<a class="btn" data-wa="525500000000" data-msg="Hola, vi su página y quisiera más información." href="https://wa.me/525500000000" rel="noopener">Escríbenos por WhatsApp</a>
+<div class="acciones"><a class="btn" href="#simulador">Simular una cita</a><a class="btn sec" href="#fichas">Explorar opciones</a></div>
+</div>
+<figure><img src="imagenes-demo/estetica.jpg" alt="Estación de manicura con esmaltes y sillones verdes" width="1200" height="800"></figure>
 </div>
 </header>
 <main id="contenido">
+<section class="bl" aria-labelledby="fichas">
+<div class="wrap"><h2 id="fichas">Cuidado para manos y uñas</h2><p>Explora los servicios de muestra y elige el que te gustaría agendar.</p><div class="fichas"><details><summary>Manicura clásica</summary><p>Servicio de 35 minutos con limado, cuidado de cutículas y esmaltado.</p><button type="button" class="btn sec sm" data-elegir="Manicura clásica">Elegir para la demo</button></details><details><summary>Esmaltado en gel</summary><p>Color de larga duración con una selección de tonos. Duración de muestra: 55 minutos.</p><button type="button" class="btn sec sm" data-elegir="Esmaltado en gel">Elegir para la demo</button></details><details><summary>Retiro de gel</summary><p>Retiro del esmalte y cuidado de uñas. Duración de muestra: 25 minutos.</p><button type="button" class="btn sec sm" data-elegir="Retiro de gel">Elegir para la demo</button></details></div></div>
+</section>
+<section class="bl" id="simulador" aria-labelledby="sim-titulo">
+<div class="wrap"><div class="simulador">
+<h2 id="sim-titulo">Simular una cita</h2>
+<p>Prueba con las opciones de muestra. Tus selecciones se quedan en esta página.</p>
+<form id="form-demo">
+<div class="campos"><label>Servicio<select name="eleccion0" required><option value="">Elige una opción</option><option>Manicura clásica</option><option>Esmaltado en gel</option><option>Retiro de gel</option></select></label><label>Día<select name="eleccion1" required><option value="">Elige una opción</option><option>Martes</option><option>Jueves</option><option>Sábado</option></select></label><label>Horario<select name="eleccion2" required><option value="">Elige una opción</option><option>10:00</option><option>13:00</option><option>16:00</option></select></label></div>
+<button type="submit" class="btn" disabled>Ver confirmación simulada</button>
+<noscript><p>Activa JavaScript para usar el simulador.</p></noscript>
+<p class="resultado" role="status" aria-atomic="true"></p>
+</form>
+</div></div>
+</section>
 <section class="bl" aria-labelledby="servicios">
 <div class="wrap">
 <h2 id="servicios">Servicios</h2>
@@ -120,7 +159,7 @@ footer a{color:var(--muted)}
 <section class="bl priv" aria-labelledby="privacidad">
 <div class="wrap">
 <h2 id="privacidad">Aviso de privacidad</h2>
-<p>Este sitio no recaba datos personales ni usa formularios, cookies de seguimiento o analítica. Solo muestra los datos de contacto del negocio (Estética Ejemplo).</p>
+<p>El formulario de muestra funciona en esta página, sin enviar ni guardar tus selecciones. Esta demo no usa cookies de seguimiento ni analítica. Solo muestra los datos de contacto del negocio (Estética Ejemplo).</p>
 <p>Si nos escribes por WhatsApp, usaremos tu número y tu mensaje únicamente para responderte. No pedimos ni publicamos datos de salud o de clientes en este sitio. Puedes pedir que borremos tu conversación escribiéndonos al mismo número.</p>
 <p>Responsable: Estética Ejemplo, Calle Ejemplo 123, Col. Ficticia, Ciudad de México, CP 00000.</p>
 </div>
@@ -135,6 +174,23 @@ footer a{color:var(--muted)}
 <script>
 /* Opcional: arma el enlace de WhatsApp con el mensaje codificado (encodeURIComponent). Sin JS el enlace abre el chat sin mensaje. */
 document.querySelectorAll("a[data-wa]").forEach(function(a){var m=a.getAttribute("data-msg");a.href="https://wa.me/"+a.getAttribute("data-wa")+(m?"?text="+encodeURIComponent(m):"")});
+
+const formDemo = document.querySelector('#form-demo');
+const camposDemo = Array.from(formDemo.querySelectorAll('select'));
+const resultadoDemo = formDemo.querySelector('.resultado');
+formDemo.addEventListener('change', () => { resultadoDemo.textContent = ''; });
+formDemo.addEventListener('submit', event => {
+  event.preventDefault();
+  resultadoDemo.textContent = 'Simulación completada. ' + camposDemo.map(campo => campo.value).join(' · ') + '.';
+});
+formDemo.querySelector('button[type=submit]').disabled = false;
+document.querySelectorAll('[data-elegir]').forEach(boton => {
+  boton.addEventListener('click', () => {
+    camposDemo[0].value = boton.dataset.elegir;
+    resultadoDemo.textContent = '';
+    camposDemo[1].focus();
+  });
+});
 </script>
 </body>
 </html>

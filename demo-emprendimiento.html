@@ -68,20 +68,59 @@ footer{padding:1.8rem 0 2.5rem;text-align:center;font-size:.875rem;color:var(--m
 footer p{margin:.2rem 0}
 footer a{color:var(--muted)}
 @media print{.banner{display:none}}
+
+.portada{padding:clamp(2rem,6vw,5rem) 0}
+.portada .wrap{display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);align-items:center;gap:clamp(1.5rem,4vw,3.5rem)}
+.portada figure{margin:0}
+.portada img{display:block;width:100%;aspect-ratio:3 / 2;object-fit:cover;border-radius:28px 28px 6px 28px;box-shadow:var(--shadow-m)}
+.portada .acciones{display:flex;flex-wrap:wrap;gap:.75rem}
+.portada .desc{margin:1rem 0 1.5rem}
+body{background:var(--demo-bg,var(--bg))}
+.simulador{background:var(--demo-bg,var(--surface-2));border:1px solid var(--line);border-radius:var(--r);padding:clamp(1rem,4vw,2rem)}
+.simulador h2{margin-bottom:.5rem}
+.simulador p{max-width:53ch}
+.campos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1rem 0}
+.campos label{font-weight:600;display:grid;align-content:start;gap:.3rem}
+.campos select{font:inherit;width:100%;min-height:3rem;background:var(--surface);color:var(--ink);border:1px solid var(--muted);border-radius:8px;padding:.4rem}
+.resultado:not(:empty){margin:1rem 0 0;padding:.8rem 1rem;background:var(--surface);border-left:4px solid var(--accent);border-radius:6px}
+.fichas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:1rem 0}
+.fichas details{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:10px;padding:.8rem 1rem}
+.fichas summary{cursor:pointer;color:var(--link);font-weight:700}
+.fichas p{margin:.65rem 0 0}
+.fichas button{margin-top:.7rem}
+@media(max-width:720px){.portada .wrap,.campos,.fichas{grid-template-columns:1fr}}
+body{--demo-bg:#eef0ff}.portada img{border-radius:8px}.portada h1{font-family:Georgia,serif;font-weight:500}
 </style>
 </head>
 <body>
 <div class="banner" role="note">Ejemplo ficticio, no es un cliente real. Datos y teléfono inventados.</div>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="portada">
-<div class="wrap">
+<div class="wrap"><div>
 <p class="giro">Productos hechos a mano (ejemplo)</p>
 <h1 id="titulo">Emprendimiento Ejemplo</h1>
 <p class="desc">Negocio inventado para mostrar cómo se vería tu página. Aquí iría una descripción breve y sincera de tu negocio.</p>
-<a class="btn" data-wa="525500000000" data-msg="Hola, vi su catálogo y quisiera una cotización." href="https://wa.me/525500000000" rel="noopener">Escríbenos por WhatsApp</a>
+<div class="acciones"><a class="btn" href="#simulador">Simular un pedido</a><a class="btn sec" href="#fichas">Explorar opciones</a></div>
+</div>
+<figure><img src="imagenes-demo/taller.jpg" alt="Bolsa artesanal de tela índigo, estuche tejido y taza de cerámica" width="1200" height="800"></figure>
 </div>
 </header>
 <main id="contenido">
+<section class="bl" aria-labelledby="fichas">
+<div class="wrap"><h2 id="fichas">Catálogo del taller</h2><p>Elige una pieza para ver su descripción y agrégala al formulario de muestra.</p><div class="fichas"><details><summary>Bolsa índigo</summary><p>Bolsa de algodón teñida en índigo, con asas largas y bolsillo interior.</p><button type="button" class="btn sec sm" data-elegir="Bolsa índigo">Elegir para la demo</button></details><details><summary>Estuche tejido</summary><p>Estuche compacto de tela tejida con cierre para guardar objetos pequeños.</p><button type="button" class="btn sec sm" data-elegir="Estuche tejido">Elegir para la demo</button></details><details><summary>Taza de cerámica</summary><p>Taza esmaltada de 300 ml, hecha a mano en tonos azul y arena.</p><button type="button" class="btn sec sm" data-elegir="Taza de cerámica">Elegir para la demo</button></details></div></div>
+</section>
+<section class="bl" id="simulador" aria-labelledby="sim-titulo">
+<div class="wrap"><div class="simulador">
+<h2 id="sim-titulo">Simular un pedido</h2>
+<p>Prueba con las opciones de muestra. Tus selecciones se quedan en esta página.</p>
+<form id="form-demo">
+<div class="campos"><label>Producto<select name="eleccion0" required><option value="">Elige una opción</option><option>Bolsa índigo</option><option>Estuche tejido</option><option>Taza de cerámica</option></select></label><label>Cantidad<select name="eleccion1" required><option value="">Elige una opción</option><option>1 pieza</option><option>2 piezas</option><option>3 piezas</option><option>4 piezas</option></select></label><label>Entrega<select name="eleccion2" required><option value="">Elige una opción</option><option>Recoger en el taller</option><option>Envío local (simulado)</option></select></label></div>
+<button type="submit" class="btn" disabled>Ver confirmación simulada</button>
+<noscript><p>Activa JavaScript para usar el simulador.</p></noscript>
+<p class="resultado" role="status" aria-atomic="true"></p>
+</form>
+</div></div>
+</section>
 <section class="bl" aria-labelledby="servicios">
 <div class="wrap">
 <h2 id="servicios">Servicios</h2>
@@ -119,7 +158,7 @@ footer a{color:var(--muted)}
 <section class="bl priv" aria-labelledby="privacidad">
 <div class="wrap">
 <h2 id="privacidad">Aviso de privacidad</h2>
-<p>Este sitio no recaba datos personales ni usa formularios, cookies de seguimiento o analítica. Solo muestra los datos de contacto del negocio (Emprendimiento Ejemplo).</p>
+<p>El formulario de muestra funciona en esta página, sin enviar ni guardar tus selecciones. Esta demo no usa cookies de seguimiento ni analítica. Solo muestra los datos de contacto del negocio (Emprendimiento Ejemplo).</p>
 <p>Si nos escribes por WhatsApp, usaremos tu número y tu mensaje únicamente para responderte. No pedimos ni publicamos datos de salud o de clientes en este sitio. Puedes pedir que borremos tu conversación escribiéndonos al mismo número.</p>
 <p>Responsable: Emprendimiento Ejemplo, Calle Ejemplo 123, Col. Ficticia, Ciudad de México, CP 00000.</p>
 </div>
@@ -134,6 +173,23 @@ footer a{color:var(--muted)}
 <script>
 /* Opcional: arma el enlace de WhatsApp con el mensaje codificado (encodeURIComponent). Sin JS el enlace abre el chat sin mensaje. */
 document.querySelectorAll("a[data-wa]").forEach(function(a){var m=a.getAttribute("data-msg");a.href="https://wa.me/"+a.getAttribute("data-wa")+(m?"?text="+encodeURIComponent(m):"")});
+
+const formDemo = document.querySelector('#form-demo');
+const camposDemo = Array.from(formDemo.querySelectorAll('select'));
+const resultadoDemo = formDemo.querySelector('.resultado');
+formDemo.addEventListener('change', () => { resultadoDemo.textContent = ''; });
+formDemo.addEventListener('submit', event => {
+  event.preventDefault();
+  resultadoDemo.textContent = 'Simulación completada. ' + camposDemo.map(campo => campo.value).join(' · ') + '.';
+});
+formDemo.querySelector('button[type=submit]').disabled = false;
+document.querySelectorAll('[data-elegir]').forEach(boton => {
+  boton.addEventListener('click', () => {
+    camposDemo[0].value = boton.dataset.elegir;
+    resultadoDemo.textContent = '';
+    camposDemo[1].focus();
+  });
+});
 </script>
 </body>
 </html>

@@ -311,14 +311,13 @@ footer nav{display:flex;gap:1.2rem;flex-wrap:wrap}
 .mk{border-radius:22px;border:1px solid var(--line-2);background:var(--bg);box-shadow:var(--shadow-m);overflow:hidden;max-width:24rem;width:100%;justify-self:center;font-size:.8125rem;line-height:1.35}
 .mk-h{display:flex;align-items:center;gap:.6rem;padding:.8rem 1rem;background:var(--surface-2);border-bottom:1px solid var(--line);font-weight:700}
 .mk-h::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);box-shadow:1rem 0 0 var(--line-2),2rem 0 0 var(--line-2);margin-right:2rem}
+.mk-photo{display:block;width:100%;aspect-ratio:2/1;object-fit:cover}
 .mk-b{padding:1rem;display:grid;gap:.6rem}
 .mk .row{display:flex;justify-content:space-between;gap:.8rem;padding:.55rem .75rem;border-radius:10px;background:var(--surface);border:1px solid var(--line)}
 .mk .row span{color:var(--muted)}
 .mk .bub{max-width:88%;padding:.5rem .75rem;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
 .mk .bub.me{justify-self:end;background:#d3f3ea;border-color:transparent;color:#0a1615}
 .mk .pill{justify-self:start;background:var(--accent);color:var(--accent-ink);font-weight:700;border-radius:99px;padding:.4rem .9rem}
-.mk .gr{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem}
-.mk .gr i{aspect-ratio:1;border-radius:10px;background:linear-gradient(135deg,var(--tint),var(--line-2))}
 .mk .slots{display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem}
 .mk .slots span{text-align:center;padding:.5rem .2rem;border-radius:10px;border:1px solid var(--line);background:var(--surface)}
 .mk .slots span.s{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:700}
@@ -518,8 +517,8 @@ footer nav{display:flex;gap:1.2rem;flex-wrap:wrap}
       <div><span class="etq">Ejemplo ficticio</span><h3>Restaurante o cafetería</h3>
         <p><strong>Problema típico:</strong> Preguntan lo mismo todo el día: horarios, menú y si hay mesa.</p>
         <p><strong>Paquete que aplica:</strong> B (respuestas automáticas) para "¿tienen mesa?" y horarios; Inicio o A si también quiere una página con menú y ubicación.</p>
-        <p><a href="demo-restaurante.html">Ver la demo ficticia: Café Ejemplo</a></p></div>
-      <div class="mk" aria-hidden="true"><div class="mk-h">Café Ejemplo</div><div class="mk-b">
+        <p><a class="btn" href="demo-restaurante.html">Simular una reservación</a></p></div>
+      <div class="mk" aria-hidden="true"><div class="mk-h">Café Ejemplo</div><img class="mk-photo" src="imagenes-demo/cafe.jpg" alt="" loading="lazy" decoding="async"><div class="mk-b">
         <div class="row"><b>Desayunos</b><span>Menú</span></div><div class="row"><b>Comidas</b><span>Menú</span></div>
         <div class="bub me">¿Tienen mesa hoy?</div><div class="bub">Hola, sí. ¿Para cuántas personas y a qué hora?</div></div></div>
     </div>
@@ -528,9 +527,9 @@ footer nav{display:flex;gap:1.2rem;flex-wrap:wrap}
       <div><span class="etq">Ejemplo ficticio</span><h3>Mini empresa o emprendimiento</h3>
         <p><strong>Problema típico:</strong> El catálogo vive en fotos sueltas y cada cotización se arma desde cero en el chat.</p>
         <p><strong>Paquete que aplica:</strong> A (una página con catálogo y botón de WhatsApp); B si quieres respuestas y etiquetas para dar seguimiento.</p>
-        <p><a href="demo-emprendimiento.html">Ver la demo ficticia: Emprendimiento Ejemplo</a></p></div>
-      <div class="mk" aria-hidden="true"><div class="mk-h">Emprendimiento Ejemplo</div><div class="mk-b">
-        <div class="gr"><i></i><i></i><i></i><i></i></div><div class="gr"><i></i><i></i><i></i><i></i></div>
+        <p><a class="btn" href="demo-emprendimiento.html">Probar el catálogo y simular un pedido</a></p></div>
+      <div class="mk" aria-hidden="true"><div class="mk-h">Emprendimiento Ejemplo</div><img class="mk-photo" src="imagenes-demo/taller.jpg" alt="" loading="lazy" decoding="async"><div class="mk-b">
+        <div class="row"><b>Productos artesanales</b><span>Catálogo</span></div>
         <span class="pill">Cotizar por WhatsApp</span></div></div>
     </div>
 
@@ -538,8 +537,8 @@ footer nav{display:flex;gap:1.2rem;flex-wrap:wrap}
       <div><span class="etq">Ejemplo ficticio</span><h3>Estética o salón</h3>
         <p><strong>Problema típico:</strong> Las citas se apartan por mensaje y se cruzan los horarios.</p>
         <p><strong>Paquete que aplica:</strong> A (página con servicios, horarios y botón para pedir cita) y B para responder disponibilidad.</p>
-        <p><a href="demo.html">Ver la demo ficticia: Estética Ejemplo</a></p></div>
-      <div class="mk" aria-hidden="true"><div class="mk-h">Estética Ejemplo</div><div class="mk-b">
+        <p><a class="btn" href="demo.html">Simular una cita</a></p></div>
+      <div class="mk" aria-hidden="true"><div class="mk-h">Estética Ejemplo</div><img class="mk-photo" src="imagenes-demo/estetica.jpg" alt="" loading="lazy" decoding="async"><div class="mk-b">
         <div class="row"><b>Corte de cabello</b><span>Servicio</span></div>
         <div class="slots"><span>10:00</span><span class="s">11:00</span><span>12:00</span></div>
         <span class="pill">Apartar cita por WhatsApp</span></div></div>
@@ -625,7 +624,7 @@ footer nav{display:flex;gap:1.2rem;flex-wrap:wrap}
           <h3>Demo de un negocio ficticio</h3>
           <p>Ejemplo inventado para mostrar cómo quedaría. No es un cliente real.</p>
           <p><strong>Problema y qué hice:</strong> Ejemplo para mostrar el proceso: de un negocio sin presencia en línea a una página simple con contacto directo.</p>
-          <p class="ir"><a href="demo.html">Ver la demo (ejemplo ficticio)</a></p>
+          <p class="ir"><a href="demo.html">Probar la agenda de la estética</a></p>
         </div>
       </article>
     </div>
@@ -642,17 +641,6 @@ footer nav{display:flex;gap:1.2rem;flex-wrap:wrap}
       <li><h3>Entrega y ajustes</h3><p>Revisas y pides ajustes (1 revisión en Inicio, 2 en A, B y C). Al aprobarlos, se paga el 50 % restante al entregar.</p></li>
     </ol>
     <p class="garantia rv">Sin sorpresas: te explico qué incluye, avanzamos con un anticipo y el 50 % restante se paga al entregar, después de aprobar los ajustes.</p>
-  </div>
-</section>
-
-<section id="sobre-mi">
-  <div class="wrap dos">
-    <div class="cab rv" style="margin:0"><p class="eyebrow">Sobre mí</p><h2>Hola, soy Hadex.</h2></div>
-    <div class="sm rv">
-      <p><strong>Soy Hadex, estudiante de Enfermería que programa con herramientas de IA.</strong></p>
-      <p>Uso la IA para avanzar más rápido, pero reviso y pruebo todo lo que entrego.</p>
-      <p>Me gusta resolver problemas pequeños y concretos. Soy estudiante, no enfermero titulado.</p>
-    </div>
   </div>
 </section>
 
